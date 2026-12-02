@@ -6,3 +6,8 @@ Lightweight Kubernetes cluster running inside a VirtualBox VM.
 - Closer to real Kubernetes
 - Multi-node clusters easily
 - Perfect for VM environments
+
+
+### Results
+
+![alt text](image.png)
