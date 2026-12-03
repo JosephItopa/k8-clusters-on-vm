@@ -49,4 +49,6 @@ Lightweight Kubernetes cluster running inside a VirtualBox VM.
 ![alt text](image-5.png)
 
 ------------------------------
-- Drain a node: kubectl drain <node-name> --ignore-daemonsets.
+- Drain a node: 'kubectl drain <node-name> --ignore-daemonsets'
+![alt text](image-6.png)
+kubectl drain shows the self-healing ability of k8s
