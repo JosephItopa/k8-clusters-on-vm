@@ -46,7 +46,7 @@ Lightweight Kubernetes cluster running inside a VirtualBox VM.
 
 - Delete a running pod manually: kubectl delete pod <pod-name>
 
+![alt text](image-5.png)
 
-
-
+------------------------------
 - Drain a node: kubectl drain <node-name> --ignore-daemonsets.
